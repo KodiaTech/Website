@@ -349,7 +349,8 @@ section {
 }
 
 /* === Process === */
-.process h2 {
+.process h2,
+.process .section-intro {
     text-align: center;
 }
 
