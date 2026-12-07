@@ -246,13 +246,22 @@ section {
     font-size: 1rem;
 }
 
-.card-grid--secondary {
-    grid-template-columns: repeat(2, 1fr);
-    margin-top: 1.5rem;
+.card--dark {
+    background: var(--anthracite);
 }
 
-.card--tinted {
-    background: #FFF8EB;
+.card--dark h3 {
+    color: var(--white);
+}
+
+.card--dark p {
+    color: var(--gray-100);
+    opacity: 0.85;
+}
+
+/* Letzte Kachel füllt die Restzeile (7 Kacheln in 1, 2 oder 3 Spalten) */
+.card-grid > .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
 }
 
 /* === Projects === */
@@ -658,9 +667,6 @@ footer {
         display: none;
     }
 
-    .card-grid--secondary {
-        grid-template-columns: 1fr;
-    }
 }
 
 @media (max-width: 600px) {
