@@ -163,14 +163,6 @@ section {
     padding: 7rem 2rem 4rem;
 }
 
-.hero-sub {
-    color: var(--gray-100);
-    opacity: 0.6;
-    font-size: 0.95rem;
-    letter-spacing: 0.03em;
-    margin-top: 0.75rem;
-}
-
 .hero-actions {
     display: flex;
     flex-wrap: wrap;
